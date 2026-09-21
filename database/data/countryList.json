@@ -1,0 +1,1227 @@
+[
+  {
+   "country_code": "AF",
+    "country_name": "Afghanistan",
+    "is_active": 1
+  },
+  {
+   "country_code": "AL",
+    "country_name": "Albania",
+    "is_active": 1
+  },
+  {
+   "country_code": "DZ",
+    "country_name": "Algeria",
+    "is_active": 1
+  },
+  {
+   "country_code": "DS",
+    "country_name": "American Samoa",
+    "is_active": 1
+  },
+  {
+   "country_code": "AD",
+    "country_name": "Andorra",
+    "is_active": 1
+  },
+  {
+   "country_code": "AO",
+    "country_name": "Angola",
+    "is_active": 1
+  },
+  {
+   "country_code": "AI",
+    "country_name": "Anguilla",
+    "is_active": 1
+  },
+  {
+   "country_code": "AQ",
+    "country_name": "Antarctica",
+    "is_active": 1
+  },
+  {
+   "country_code": "AG",
+    "country_name": "Antigua and Barbuda",
+    "is_active": 1
+  },
+  {
+   "country_code": "AR",
+    "country_name": "Argentina",
+    "is_active": 1
+  },
+  {
+   "country_code": "AM",
+    "country_name": "Armenia",
+    "is_active": 1
+  },
+  {
+   "country_code": "AW",
+    "country_name": "Aruba",
+    "is_active": 1
+  },
+  {
+   "country_code": "AU",
+    "country_name": "Australia",
+    "is_active": 1
+  },
+  {
+   "country_code": "AT",
+    "country_name": "Austria",
+    "is_active": 1
+  },
+  {
+   "country_code": "AZ",
+    "country_name": "Azerbaijan",
+    "is_active": 1
+  },
+  {
+   "country_code": "BS",
+    "country_name": "Bahamas",
+    "is_active": 1
+  },
+  {
+   "country_code": "BH",
+    "country_name": "Bahrain",
+    "is_active": 1
+  },
+  {
+   "country_code": "BD",
+    "country_name": "Bangladesh",
+    "is_active": 1
+  },
+  {
+   "country_code": "BB",
+    "country_name": "Barbados",
+    "is_active": 1
+  },
+  {
+   "country_code": "BY",
+    "country_name": "Belarus",
+    "is_active": 1
+  },
+  {
+   "country_code": "BE",
+    "country_name": "Belgium",
+    "is_active": 1
+  },
+  {
+   "country_code": "BZ",
+    "country_name": "Belize",
+    "is_active": 1
+  },
+  {
+   "country_code": "BJ",
+    "country_name": "Benin",
+    "is_active": 1
+  },
+  {
+   "country_code": "BM",
+    "country_name": "Bermuda",
+    "is_active": 1
+  },
+  {
+   "country_code": "BT",
+    "country_name": "Bhutan",
+    "is_active": 1
+  },
+  {
+   "country_code": "BO",
+    "country_name": "Bolivia",
+    "is_active": 1
+  },
+  {
+   "country_code": "BA",
+    "country_name": "Bosnia and Herzegovina",
+    "is_active": 1
+  },
+  {
+   "country_code": "BW",
+    "country_name": "Botswana",
+    "is_active": 1
+  },
+  {
+   "country_code": "BV",
+    "country_name": "Bouvet Island",
+    "is_active": 1
+  },
+  {
+   "country_code": "BR",
+    "country_name": "Brazil",
+    "is_active": 1
+  },
+  {
+   "country_code": "IO",
+    "country_name": "British Indian Ocean Territory",
+    "is_active": 1
+  },
+  {
+   "country_code": "BN",
+    "country_name": "Brunei Darussalam",
+    "is_active": 1
+  },
+  {
+   "country_code": "BG",
+    "country_name": "Bulgaria",
+    "is_active": 1
+  },
+  {
+   "country_code": "BF",
+    "country_name": "Burkina Faso",
+    "is_active": 1
+  },
+  {
+   "country_code": "BI",
+    "country_name": "Burundi",
+    "is_active": 1
+  },
+  {
+   "country_code": "KH",
+    "country_name": "Cambodia",
+    "is_active": 1
+  },
+  {
+   "country_code": "CM",
+    "country_name": "Cameroon",
+    "is_active": 1
+  },
+  {
+   "country_code": "CA",
+    "country_name": "Canada",
+    "is_active": 1
+  },
+  {
+   "country_code": "CV",
+    "country_name": "Cape Verde",
+    "is_active": 1
+  },
+  {
+   "country_code": "KY",
+    "country_name": "Cayman Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "CF",
+    "country_name": "Central African Republic",
+    "is_active": 1
+  },
+  {
+   "country_code": "TD",
+    "country_name": "Chad",
+    "is_active": 1
+  },
+  {
+   "country_code": "CL",
+    "country_name": "Chile",
+    "is_active": 1
+  },
+  {
+   "country_code": "CN",
+    "country_name": "China",
+    "is_active": 1
+  },
+  {
+   "country_code": "CX",
+    "country_name": "Christmas Island",
+    "is_active": 1
+  },
+  {
+   "country_code": "CC",
+    "country_name": "Cocos {Keeling} Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "CO",
+    "country_name": "Colombia",
+    "is_active": 1
+  },
+  {
+   "country_code": "KM",
+    "country_name": "Comoros",
+    "is_active": 1
+  },
+  {
+   "country_code": "CG",
+    "country_name": "Congo",
+    "is_active": 1
+  },
+  {
+   "country_code": "CK",
+    "country_name": "Cook Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "CR",
+    "country_name": "Costa Rica",
+    "is_active": 1
+  },
+  {
+   "country_code": "HR",
+    "country_name": "Croatia {Hrvatska}",
+    "is_active": 1
+  },
+  {
+   "country_code": "CU",
+    "country_name": "Cuba",
+    "is_active": 1
+  },
+  {
+   "country_code": "CY",
+    "country_name": "Cyprus",
+    "is_active": 1
+  },
+  {
+   "country_code": "CZ",
+    "country_name": "Czech Republic",
+    "is_active": 1
+  },
+  {
+   "country_code": "DK",
+    "country_name": "Denmark",
+    "is_active": 1
+  },
+  {
+   "country_code": "DJ",
+    "country_name": "Djibouti",
+    "is_active": 1
+  },
+  {
+   "country_code": "DM",
+    "country_name": "Dominica",
+    "is_active": 1
+  },
+  {
+   "country_code": "DO",
+    "country_name": "Dominican Republic",
+    "is_active": 1
+  },
+  {
+   "country_code": "TP",
+    "country_name": "East Timor",
+    "is_active": 1
+  },
+  {
+   "country_code": "EC",
+    "country_name": "Ecuador",
+    "is_active": 1
+  },
+  {
+   "country_code": "EG",
+    "country_name": "Egypt",
+    "is_active": 1
+  },
+  {
+   "country_code": "SV",
+    "country_name": "El Salvador",
+    "is_active": 1
+  },
+  {
+   "country_code": "GQ",
+    "country_name": "Equatorial Guinea",
+    "is_active": 1
+  },
+  {
+   "country_code": "ER",
+    "country_name": "Eritrea",
+    "is_active": 1
+  },
+  {
+   "country_code": "EE",
+    "country_name": "Estonia",
+    "is_active": 1
+  },
+  {
+   "country_code": "ET",
+    "country_name": "Ethiopia",
+    "is_active": 1
+  },
+  {
+   "country_code": "FK",
+    "country_name": "Falkland Islands {Malvinas}",
+    "is_active": 1
+  },
+  {
+   "country_code": "FO",
+    "country_name": "Faroe Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "FJ",
+    "country_name": "Fiji",
+    "is_active": 1
+  },
+  {
+   "country_code": "FI",
+    "country_name": "Finland",
+    "is_active": 1
+  },
+  {
+   "country_code": "FR",
+    "country_name": "France",
+    "is_active": 1
+  },
+  {
+   "country_code": "FX",
+    "country_name": "France, Metropolitan",
+    "is_active": 1
+  },
+  {
+   "country_code": "GF",
+    "country_name": "French Guiana",
+    "is_active": 1
+  },
+  {
+   "country_code": "PF",
+    "country_name": "French Polynesia",
+    "is_active": 1
+  },
+  {
+   "country_code": "TF",
+    "country_name": "French Southern Territories",
+    "is_active": 1
+  },
+  {
+   "country_code": "GA",
+    "country_name": "Gabon",
+    "is_active": 1
+  },
+  {
+   "country_code": "GM",
+    "country_name": "Gambia",
+    "is_active": 1
+  },
+  {
+   "country_code": "GE",
+    "country_name": "Georgia",
+    "is_active": 1
+  },
+  {
+   "country_code": "DE",
+    "country_name": "Germany",
+    "is_active": 1
+  },
+  {
+   "country_code": "GH",
+    "country_name": "Ghana",
+    "is_active": 1
+  },
+  {
+   "country_code": "GI",
+    "country_name": "Gibraltar",
+    "is_active": 1
+  },
+  {
+   "country_code": "GK",
+    "country_name": "Guernsey",
+    "is_active": 1
+  },
+  {
+   "country_code": "GR",
+    "country_name": "Greece",
+    "is_active": 1
+  },
+  {
+   "country_code": "GL",
+    "country_name": "Greenland",
+    "is_active": 1
+  },
+  {
+   "country_code": "GD",
+    "country_name": "Grenada",
+    "is_active": 1
+  },
+  {
+   "country_code": "GP",
+    "country_name": "Guadeloupe",
+    "is_active": 1
+  },
+  {
+   "country_code": "GU",
+    "country_name": "Guam",
+    "is_active": 1
+  },
+  {
+   "country_code": "GT",
+    "country_name": "Guatemala",
+    "is_active": 1
+  },
+  {
+   "country_code": "GN",
+    "country_name": "Guinea",
+    "is_active": 1
+  },
+  {
+   "country_code": "GW",
+    "country_name": "Guinea-Bissau",
+    "is_active": 1
+  },
+  {
+   "country_code": "GY",
+    "country_name": "Guyana",
+    "is_active": 1
+  },
+  {
+   "country_code": "HT",
+    "country_name": "Haiti",
+    "is_active": 1
+  },
+  {
+   "country_code": "HM",
+    "country_name": "Heard and Mc Donald Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "HN",
+    "country_name": "Honduras",
+    "is_active": 1
+  },
+  {
+   "country_code": "HK",
+    "country_name": "Hong Kong",
+    "is_active": 1
+  },
+  {
+   "country_code": "HU",
+    "country_name": "Hungary",
+    "is_active": 1
+  },
+  {
+   "country_code": "IS",
+    "country_name": "Iceland",
+    "is_active": 1
+  },
+  {
+   "country_code": "IN",
+    "country_name": "India",
+    "is_active": 1
+  },
+  {
+   "country_code": "IM",
+    "country_name": "Isle of Man",
+    "is_active": 1
+  },
+  {
+   "country_code": "ID",
+    "country_name": "Indonesia",
+    "is_active": 1
+  },
+  {
+   "country_code": "IR",
+    "country_name": "Iran {Islamic Republic of}",
+    "is_active": 1
+  },
+  {
+   "country_code": "IQ",
+    "country_name": "Iraq",
+    "is_active": 1
+  },
+  {
+   "country_code": "IE",
+    "country_name": "Ireland",
+    "is_active": 1
+  },
+  {
+   "country_code": "IL",
+    "country_name": "Israel",
+    "is_active": 1
+  },
+  {
+   "country_code": "IT",
+    "country_name": "Italy",
+    "is_active": 1
+  },
+  {
+   "country_code": "CI",
+    "country_name": "Ivory Coast",
+    "is_active": 1
+  },
+  {
+   "country_code": "JE",
+    "country_name": "Jersey",
+    "is_active": 1
+  },
+  {
+   "country_code": "JM",
+    "country_name": "Jamaica",
+    "is_active": 1
+  },
+  {
+   "country_code": "JP",
+    "country_name": "Japan",
+    "is_active": 1
+  },
+  {
+   "country_code": "JO",
+    "country_name": "Jordan",
+    "is_active": 1
+  },
+  {
+   "country_code": "KZ",
+    "country_name": "Kazakhstan",
+    "is_active": 1
+  },
+  {
+   "country_code": "KE",
+    "country_name": "Kenya",
+    "is_active": 1
+  },
+  {
+   "country_code": "KI",
+    "country_name": "Kiribati",
+    "is_active": 1
+  },
+  {
+   "country_code": "KP",
+    "country_name": "Korea, Democratic People's Republic of",
+    "is_active": 1
+  },
+  {
+   "country_code": "KR",
+    "country_name": "Korea, Republic of",
+    "is_active": 1
+  },
+  {
+   "country_code": "XK",
+    "country_name": "Kosovo",
+    "is_active": 1
+  },
+  {
+   "country_code": "KW",
+    "country_name": "Kuwait",
+    "is_active": 1
+  },
+  {
+   "country_code": "KG",
+    "country_name": "Kyrgyzstan",
+    "is_active": 1
+  },
+  {
+   "country_code": "LA",
+    "country_name": "Lao People's Democratic Republic",
+    "is_active": 1
+  },
+  {
+   "country_code": "LV",
+    "country_name": "Latvia",
+    "is_active": 1
+  },
+  {
+   "country_code": "LB",
+    "country_name": "Lebanon",
+    "is_active": 1
+  },
+  {
+   "country_code": "LS",
+    "country_name": "Lesotho",
+    "is_active": 1
+  },
+  {
+   "country_code": "LR",
+    "country_name": "Liberia",
+    "is_active": 1
+  },
+  {
+   "country_code": "LY",
+    "country_name": "Libyan Arab Jamahiriya",
+    "is_active": 1
+  },
+  {
+   "country_code": "LI",
+    "country_name": "Liechtenstein",
+    "is_active": 1
+  },
+  {
+   "country_code": "LT",
+    "country_name": "Lithuania",
+    "is_active": 1
+  },
+  {
+   "country_code": "LU",
+    "country_name": "Luxembourg",
+    "is_active": 1
+  },
+  {
+   "country_code": "MO",
+    "country_name": "Macau",
+    "is_active": 1
+  },
+  {
+   "country_code": "MK",
+    "country_name": "Macedonia",
+    "is_active": 1
+  },
+  {
+   "country_code": "MG",
+    "country_name": "Madagascar",
+    "is_active": 1
+  },
+  {
+   "country_code": "MW",
+    "country_name": "Malawi",
+    "is_active": 1
+  },
+  {
+   "country_code": "MY",
+    "country_name": "Malaysia",
+    "is_active": 1
+  },
+  {
+   "country_code": "MV",
+    "country_name": "Maldives",
+    "is_active": 1
+  },
+  {
+   "country_code": "ML",
+    "country_name": "Mali",
+    "is_active": 1
+  },
+  {
+   "country_code": "MT",
+    "country_name": "Malta",
+    "is_active": 1
+  },
+  {
+   "country_code": "MH",
+    "country_name": "Marshall Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "MQ",
+    "country_name": "Martinique",
+    "is_active": 1
+  },
+  {
+   "country_code": "MR",
+    "country_name": "Mauritania",
+    "is_active": 1
+  },
+  {
+   "country_code": "MU",
+    "country_name": "Mauritius",
+    "is_active": 1
+  },
+  {
+   "country_code": "TY",
+    "country_name": "Mayotte",
+    "is_active": 1
+  },
+  {
+   "country_code": "MX",
+    "country_name": "Mexico",
+    "is_active": 1
+  },
+  {
+   "country_code": "FM",
+    "country_name": "Micronesia, Federated States of",
+    "is_active": 1
+  },
+  {
+   "country_code": "MD",
+    "country_name": "Moldova, Republic of",
+    "is_active": 1
+  },
+  {
+   "country_code": "MC",
+    "country_name": "Monaco",
+    "is_active": 1
+  },
+  {
+   "country_code": "MN",
+    "country_name": "Mongolia",
+    "is_active": 1
+  },
+  {
+   "country_code": "ME",
+    "country_name": "Montenegro",
+    "is_active": 1
+  },
+  {
+   "country_code": "MS",
+    "country_name": "Montserrat",
+    "is_active": 1
+  },
+  {
+   "country_code": "MA",
+    "country_name": "Morocco",
+    "is_active": 1
+  },
+  {
+   "country_code": "MZ",
+    "country_name": "Mozambique",
+    "is_active": 1
+  },
+  {
+   "country_code": "MM",
+    "country_name": "Myanmar",
+    "is_active": 1
+  },
+  {
+   "country_code": "NA",
+    "country_name": "Namibia",
+    "is_active": 1
+  },
+  {
+   "country_code": "NR",
+    "country_name": "Nauru",
+    "is_active": 1
+  },
+  {
+   "country_code": "NP",
+    "country_name": "Nepal",
+    "is_active": 1
+  },
+  {
+   "country_code": "NL",
+    "country_name": "Netherlands",
+    "is_active": 1
+  },
+  {
+   "country_code": "AN",
+    "country_name": "Netherlands Antilles",
+    "is_active": 1
+  },
+  {
+   "country_code": "NC",
+    "country_name": "New Caledonia",
+    "is_active": 1
+  },
+  {
+   "country_code": "NZ",
+    "country_name": "New Zealand",
+    "is_active": 1
+  },
+  {
+   "country_code": "NI",
+    "country_name": "Nicaragua",
+    "is_active": 1
+  },
+  {
+   "country_code": "NE",
+    "country_name": "Niger",
+    "is_active": 1
+  },
+  {
+   "country_code": "NG",
+    "country_name": "Nigeria",
+    "is_active": 1
+  },
+  {
+   "country_code": "NU",
+    "country_name": "Niue",
+    "is_active": 1
+  },
+  {
+   "country_code": "NF",
+    "country_name": "Norfolk Island",
+    "is_active": 1
+  },
+  {
+   "country_code": "MP",
+    "country_name": "Northern Mariana Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "NO",
+    "country_name": "Norway",
+    "is_active": 1
+  },
+  {
+   "country_code": "OM",
+    "country_name": "Oman",
+    "is_active": 1
+  },
+  {
+   "country_code": "PK",
+    "country_name": "Pakistan",
+    "is_active": 1
+  },
+  {
+   "country_code": "PW",
+    "country_name": "Palau",
+    "is_active": 1
+  },
+  {
+   "country_code": "PS",
+    "country_name": "Palestine",
+    "is_active": 1
+  },
+  {
+   "country_code": "PA",
+    "country_name": "Panama",
+    "is_active": 1
+  },
+  {
+   "country_code": "PG",
+    "country_name": "Papua New Guinea",
+    "is_active": 1
+  },
+  {
+   "country_code": "PY",
+    "country_name": "Paraguay",
+    "is_active": 1
+  },
+  {
+   "country_code": "PE",
+    "country_name": "Peru",
+    "is_active": 1
+  },
+  {
+   "country_code": "PH",
+    "country_name": "Philippines",
+    "is_active": 1
+  },
+  {
+   "country_code": "PN",
+    "country_name": "Pitcairn",
+    "is_active": 1
+  },
+  {
+   "country_code": "PL",
+    "country_name": "Poland",
+    "is_active": 1
+  },
+  {
+   "country_code": "PT",
+    "country_name": "Portugal",
+    "is_active": 1
+  },
+  {
+   "country_code": "PR",
+    "country_name": "Puerto Rico",
+    "is_active": 1
+  },
+  {
+   "country_code": "QA",
+    "country_name": "Qatar",
+    "is_active": 1
+  },
+  {
+   "country_code": "RE",
+    "country_name": "Reunion",
+    "is_active": 1
+  },
+  {
+   "country_code": "RO",
+    "country_name": "Romania",
+    "is_active": 1
+  },
+  {
+   "country_code": "RU",
+    "country_name": "Russian Federation",
+    "is_active": 1
+  },
+  {
+   "country_code": "RW",
+    "country_name": "Rwanda",
+    "is_active": 1
+  },
+  {
+   "country_code": "KN",
+    "country_name": "Saint Kitts and Nevis",
+    "is_active": 1
+  },
+  {
+   "country_code": "LC",
+    "country_name": "Saint Lucia",
+    "is_active": 1
+  },
+  {
+   "country_code": "VC",
+    "country_name": "Saint Vincent and the Grenadines",
+    "is_active": 1
+  },
+  {
+   "country_code": "WS",
+    "country_name": "Samoa",
+    "is_active": 1
+  },
+  {
+   "country_code": "SM",
+    "country_name": "San Marino",
+    "is_active": 1
+  },
+  {
+   "country_code": "ST",
+    "country_name": "Sao Tome and Principe",
+    "is_active": 1
+  },
+  {
+   "country_code": "SA",
+    "country_name": "Saudi Arabia",
+    "is_active": 1
+  },
+  {
+   "country_code": "SN",
+    "country_name": "Senegal",
+    "is_active": 1
+  },
+  {
+   "country_code": "RS",
+    "country_name": "Serbia",
+    "is_active": 1
+  },
+  {
+   "country_code": "SC",
+    "country_name": "Seychelles",
+    "is_active": 1
+  },
+  {
+   "country_code": "SL",
+    "country_name": "Sierra Leone",
+    "is_active": 1
+  },
+  {
+   "country_code": "SG",
+    "country_name": "Singapore",
+    "is_active": 1
+  },
+  {
+   "country_code": "SK",
+    "country_name": "Slovakia",
+    "is_active": 1
+  },
+  {
+   "country_code": "SI",
+    "country_name": "Slovenia",
+    "is_active": 1
+  },
+  {
+   "country_code": "SB",
+    "country_name": "Solomon Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "SO",
+    "country_name": "Somalia",
+    "is_active": 1
+  },
+  {
+   "country_code": "ZA",
+    "country_name": "South Africa",
+    "is_active": 1
+  },
+  {
+   "country_code": "GS",
+    "country_name": "South Georgia South Sandwich Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "ES",
+    "country_name": "Spain",
+    "is_active": 1
+  },
+  {
+   "country_code": "LK",
+    "country_name": "Sri Lanka",
+    "is_active": 1
+  },
+  {
+   "country_code": "SH",
+    "country_name": "St. Helena",
+    "is_active": 1
+  },
+  {
+   "country_code": "PM",
+    "country_name": "St. Pierre and Miquelon",
+    "is_active": 1
+  },
+  {
+   "country_code": "SD",
+    "country_name": "Sudan",
+    "is_active": 1
+  },
+  {
+   "country_code": "SR",
+    "country_name": "Suriname",
+    "is_active": 1
+  },
+  {
+   "country_code": "SJ",
+    "country_name": "Svalbard and Jan Mayen Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "SZ",
+    "country_name": "Swaziland",
+    "is_active": 1
+  },
+  {
+   "country_code": "SE",
+    "country_name": "Sweden",
+    "is_active": 1
+  },
+  {
+   "country_code": "CH",
+    "country_name": "Switzerland",
+    "is_active": 1
+  },
+  {
+   "country_code": "SY",
+    "country_name": "Syrian Arab Republic",
+    "is_active": 1
+  },
+  {
+   "country_code": "TW",
+    "country_name": "Taiwan",
+    "is_active": 1
+  },
+  {
+   "country_code": "TJ",
+    "country_name": "Tajikistan",
+    "is_active": 1
+  },
+  {
+   "country_code": "TZ",
+    "country_name": "Tanzania, United Republic of",
+    "is_active": 1
+  },
+  {
+   "country_code": "TH",
+    "country_name": "Thailand",
+    "is_active": 1
+  },
+  {
+   "country_code": "TG",
+    "country_name": "Togo",
+    "is_active": 1
+  },
+  {
+   "country_code": "TK",
+    "country_name": "Tokelau",
+    "is_active": 1
+  },
+  {
+   "country_code": "TO",
+    "country_name": "Tonga",
+    "is_active": 1
+  },
+  {
+   "country_code": "TT",
+    "country_name": "Trinidad and Tobago",
+    "is_active": 1
+  },
+  {
+   "country_code": "TN",
+    "country_name": "Tunisia",
+    "is_active": 1
+  },
+  {
+   "country_code": "TR",
+    "country_name": "Turkey",
+    "is_active": 1
+  },
+  {
+   "country_code": "TM",
+    "country_name": "Turkmenistan",
+    "is_active": 1
+  },
+  {
+   "country_code": "TC",
+    "country_name": "Turks and Caicos Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "TV",
+    "country_name": "Tuvalu",
+    "is_active": 1
+  },
+  {
+   "country_code": "UG",
+    "country_name": "Uganda",
+    "is_active": 1
+  },
+  {
+   "country_code": "UA",
+    "country_name": "Ukraine",
+    "is_active": 1
+  },
+  {
+   "country_code": "AE",
+    "country_name": "United Arab Emirates",
+    "is_active": 1
+  },
+  {
+   "country_code": "GB",
+    "country_name": "United Kingdom",
+    "is_active": 1
+  },
+  {
+   "country_code": "US",
+    "country_name": "United States",
+    "is_active": 1
+  },
+  {
+   "country_code": "UM",
+    "country_name": "United States minor outlying islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "UY",
+    "country_name": "Uruguay",
+    "is_active": 1
+  },
+  {
+   "country_code": "UZ",
+    "country_name": "Uzbekistan",
+    "is_active": 1
+  },
+  {
+   "country_code": "VU",
+    "country_name": "Vanuatu",
+    "is_active": 1
+  },
+  {
+   "country_code": "VA",
+    "country_name": "Vatican City State",
+    "is_active": 1
+  },
+  {
+   "country_code": "VE",
+    "country_name": "Venezuela",
+    "is_active": 1
+  },
+  {
+   "country_code": "VN",
+    "country_name": "Vietnam",
+    "is_active": 1
+  },
+  {
+   "country_code": "VG",
+    "country_name": "Virgin Islands {British}",
+    "is_active": 1
+  },
+  {
+   "country_code": "VI",
+    "country_name": "Virgin Islands {U.S.}",
+    "is_active": 1
+  },
+  {
+   "country_code": "WF",
+    "country_name": "Wallis and Futuna Islands",
+    "is_active": 1
+  },
+  {
+   "country_code": "EH",
+    "country_name": "Western Sahara",
+    "is_active": 1
+  },
+  {
+   "country_code": "YE",
+    "country_name": "Yemen",
+    "is_active": 1
+  },
+  {
+   "country_code": "ZR",
+    "country_name": "Zaire",
+    "is_active": 1
+  },
+  {
+   "country_code": "ZM",
+    "country_name": "Zambia",
+    "is_active": 1
+  },
+  {
+   "country_code": "ZW",
+    "country_name": "Zimbabwe",
+    "is_active": 1
+  }
+]

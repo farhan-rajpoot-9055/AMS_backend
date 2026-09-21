@@ -1,0 +1,212 @@
+[
+  {
+    "name": "US Dollar",
+    "currency_code": "USD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Australian Dollar",
+    "currency_code": "AUD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Korean Won",
+    "currency_code": "KRW",
+    "symbol": "₩",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Japanese Yen",
+    "currency_code": "JPY",
+    "symbol": "¥",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Bulgarian Lev",
+    "currency_code": "BGN",
+    "symbol": "лB",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Czech Koruna",
+    "currency_code": "CZK",
+    "symbol": "Kč",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Danish Krone",
+    "currency_code": "DKK",
+    "symbol": "kr",
+    "exchange_rate": 0
+  },
+  {
+    "name": "British Pound",
+    "currency_code": "GBP",
+    "symbol": "£",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Hungarian Forint",
+    "currency_code": "HUF",
+    "symbol": "Ft",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Lithuanian Litas",
+    "currency_code": "LTL",
+    "symbol": "Lt",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Latvian Lat",
+    "currency_code": "LVL",
+    "symbol": "Ls",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Polish Zloty",
+    "currency_code": "PLN",
+    "symbol": "zł",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Romanian New Leu",
+    "currency_code": "RON",
+    "symbol": "lei",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Swedish Krona",
+    "currency_code": "SEK",
+    "symbol": "kr",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Swiss Franc",
+    "currency_code": "CHF",
+    "symbol": "CHF",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Norwegian Krone",
+    "currency_code": "NOK",
+    "symbol": "kr",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Croatian Kruna",
+    "currency_code": "HRK",
+    "symbol": "kn",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Russian Ruble",
+    "currency_code": "RUB",
+    "symbol": "руб",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Turkish Lira",
+    "currency_code": "TRY",
+    "symbol": "₤",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Brazilian Real",
+    "currency_code": "BRL",
+    "symbol": "R$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Canadan Dollar",
+    "currency_code": "CAD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Chinese Yuan",
+    "currency_code": "CNY",
+    "symbol": "¥",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Hong Kong Dollar",
+    "currency_code": "HKD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Indonesian Rupiah",
+    "currency_code": "IDR",
+    "symbol": "Rp",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Israeli Shekel",
+    "currency_code": "ILS",
+    "symbol": "₪",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Indian Rupee",
+    "currency_code": "INR",
+    "symbol": "₨",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Mexican Peso",
+    "currency_code": "MXN",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Malaysian Ringgit",
+    "currency_code": "MYR",
+    "symbol": "RM",
+    "exchange_rate": 0
+  },
+  {
+    "name": "New Zealand Dollar",
+    "currency_code": "NZD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Philippine Peso",
+    "currency_code": "PHP",
+    "symbol": "₱",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Singaporean Dollar",
+    "currency_code": "SGD",
+    "symbol": "$",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Thai Baht",
+    "currency_code": "THB",
+    "symbol": "฿",
+    "exchange_rate": 0
+  },
+  {
+    "name": "South African Rand",
+    "currency_code": "ZAR",
+    "symbol": "R",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Euro",
+    "currency_code": "EUR",
+    "symbol": "€",
+    "exchange_rate": 0
+  },
+  {
+    "name": "Bangladeshi Taka",
+    "currency_code": "BDT",
+    "symbol": "৳",
+    "exchange_rate": 0
+  }
+]
