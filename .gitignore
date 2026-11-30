@@ -80,3 +80,5 @@ workspace.xml
 .env
 .env.*
 !.env.example
+database/db/*.sql
+database/db/fileEnvironment
